@@ -1,0 +1,25 @@
+#mediaImg {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 60px;
+    padding: 20px;
+}
+
+#mediaContainer {
+    display: flex;
+    justify-content: flex-start;
+    gap: 0px;
+    padding: 70px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    flex-direction: column;
+    
+}
+body {
+    display: flex;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    height: 100hv;
+}
